@@ -1,8 +1,8 @@
 {
-  "version": "1.3.6",
-  "file": "pkg-c83006338d1b.enc",
-  "sha256": "860269604e9e96f9efa865eeb0af40f5671e8253663f1d2469d20d6c70d3ab7d",
-  "signature": "JOEI5iDgwc9RAv5ydVzS/qbkAtv3vCP9qMg+pJwd4BUsOowb9WmLTH9kEwCuxSe2IPmvheK5vftwoO7GBto1BA==",
-  "size": 8506831,
-  "notes": "黑幀過濾不閃爍,鏡像30fps低延遲"
+  "version": "1.3.7",
+  "file": "pkg-23588a88c105.enc",
+  "sha256": "7e65490cd488d0ea89570a489c761b94eb7997dead555f44cc0815c5e3d70ec9",
+  "signature": "pw9HT1go47xWTp11jZuCaPZUZJjIHdjUY935aXG/xoC5nLKZm4rmC6JFBtW1vcElf9+om7x0Hg3YT2/JI47cBg==",
+  "size": 8510209,
+  "notes": "mirror hardware H264 1920x1080 30fps"
 }
