@@ -1,11 +1,11 @@
 {
-  "version": "1.5.2",
-  "versionCode": 9,
-  "file": "pkg-helper-a0ad4b8ec77d8f1d.enc",
-  "sha256": "a0ad4b8ec77d8f1d74db194ce4cb876079a8fd6b0e411ffd77075e30de4fd0f7",
+  "version": "1.5.4",
+  "versionCode": 11,
+  "file": "pkg-helper-60c523792a58a5fb.enc",
+  "sha256": "60c523792a58a5fb20c10ef1b3782ca7f7eff0a9d383ff4140fe5271c17bd143",
   "size": 99806,
-  "iv": "zhUga7fpinqKWFbs",
-  "key": "yh+0k2TwzovIbQFGpfi/F++izq1MrZoeEoXZbLeJaYY=",
-  "notes": "黑幀過濾,30fps",
-  "signature": "MEUCIBDdBwK/f/19/etMOOb+k8Ga9NpxKVyjEYyvuQbg0HeMAiEA7gZ/ycz4d0kVMeIYt5ZAbq236D1EEk1iniSuy0dkIzU="
+  "iv": "NmHJ2IMEgpEKCCEd",
+  "key": "j5E7fQomuiRfA3KTUARkCl8dNs+GrLAPVRg9FXeTj+8=",
+  "notes": "version display fix, auto restart mirror, faster mirror",
+  "signature": "MEYCIQC+AroVj8Q5+q/V/wa+CRYea78cWSuzut+xIyCRcbi2VwIhAO7Jd7vcW99XMzicRylfko//6Z5jTEHKUAh9//J9Rfc8"
 }
