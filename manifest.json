@@ -1,8 +1,8 @@
 {
-  "version": "1.3.1",
-  "file": "pkg-4bb2300fb9d2.enc",
-  "sha256": "0afebbdb6ff55d894574fd1429df2c5f3ac1bf3266f3b8db6cb51e3a9462e3f0",
-  "signature": "J9JtoUaHBInRohVrEeGfU6EbV2sMojExpnaI0rVBVhxX0dh7lyut8QcJLcUqh+8oqAx7xCBjekdkoRtzGr0mDw==",
-  "size": 8483490,
-  "notes": "修按鍵進電視手機沒反應：虛擬顯示器START_APP預設force-stop確保App在擷取顯示器、按鍵後無新幀強制關鍵幀/快速拆輪、每鍵診斷記錄控制目標；設定頁大字顯示電腦區網/Tailscale IP與iPad網址可複製"
+  "version": "1.3.2",
+  "file": "pkg-641058a9f5e9.enc",
+  "sha256": "c1551f5d2f469291709ad404246936166c1ae25c79a44168464feb4c57ecb325",
+  "signature": "fxDpuEioPxAnHVtcf3C9Fuba5xSfzWuVyIryMTQN0ixfWWGrwP/TaHEK7VRDG2T8twIBJI62wOKDoVX0GPiZBA==",
+  "size": 8497125,
+  "notes": "修手機沒畫面：WebRTC宣告level對齊實際SPS(42e029)、jitter buffer改80ms、新連線確保關鍵幀SPS/PPS、video muted起播、手機解碼統計進診斷；修記住裝置：token雙寫雙讀+備援、輪替5分鐘寬限"
 }
