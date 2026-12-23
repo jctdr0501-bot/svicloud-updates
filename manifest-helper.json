@@ -1,11 +1,11 @@
 {
-  "version": "1.5.1",
-  "versionCode": 8,
-  "file": "pkg-helper-072aaa16bda6c97e.enc",
-  "sha256": "072aaa16bda6c97eea6d96a26372e3776fe175dc8b3774252e92d4fad49f2884",
+  "version": "1.5.2",
+  "versionCode": 9,
+  "file": "pkg-helper-a0ad4b8ec77d8f1d.enc",
+  "sha256": "a0ad4b8ec77d8f1d74db194ce4cb876079a8fd6b0e411ffd77075e30de4fd0f7",
   "size": 99806,
-  "iv": "x6NLnEP2QnWMp1/K",
-  "key": "r2VF2huCDXrRu8xrScZn/ZtHtFFV1mLZBythsfCe0p8=",
-  "notes": "開機自動鏡像,root預授免點立即開始",
-  "signature": "MEUCIQCSAFg7lA/JldCtOuWQ78zVS05YWtxVCSUccbHyBkQc+AIgHyyzCOLl/C4LCbq40MiVr4EL6fK3jAVGEhg/iF4H3uY="
+  "iv": "zhUga7fpinqKWFbs",
+  "key": "yh+0k2TwzovIbQFGpfi/F++izq1MrZoeEoXZbLeJaYY=",
+  "notes": "黑幀過濾,30fps",
+  "signature": "MEUCIBDdBwK/f/19/etMOOb+k8Ga9NpxKVyjEYyvuQbg0HeMAiEA7gZ/ycz4d0kVMeIYt5ZAbq236D1EEk1iniSuy0dkIzU="
 }
