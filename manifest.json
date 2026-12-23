@@ -1,8 +1,8 @@
 {
-  "version": "1.3.5",
-  "file": "pkg-26e98aed8c6c.enc",
-  "sha256": "f4979aec7438a82ff7bfe024ae96174e3dc64a4f1e9841514657b758a169e445",
-  "signature": "9hXBYILLzLkaw3Z4oZq4A1kvatT10QGpQQW54AWtGsxf+NsHeTZeYMw2i7mW/tRTg5wye8CMnLbhTeKPqUnGCQ==",
-  "size": 8506910,
-  "notes": "修閃爍斷線:靜止不拆輪,mirror按鍵不拆,MJPEG遮罩不蓋畫面,鏡像免同意"
+  "version": "1.3.6",
+  "file": "pkg-c83006338d1b.enc",
+  "sha256": "860269604e9e96f9efa865eeb0af40f5671e8253663f1d2469d20d6c70d3ab7d",
+  "signature": "JOEI5iDgwc9RAv5ydVzS/qbkAtv3vCP9qMg+pJwd4BUsOowb9WmLTH9kEwCuxSe2IPmvheK5vftwoO7GBto1BA==",
+  "size": 8506831,
+  "notes": "黑幀過濾不閃爍,鏡像30fps低延遲"
 }
