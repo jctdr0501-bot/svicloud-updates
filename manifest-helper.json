@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "versionCode": 7,
-  "file": "pkg-helper-258e2c8a380a17fa.enc",
-  "sha256": "258e2c8a380a17fa2c66a85c0f01b049a592aad97b7ef2117265bbe3e0ce95c2",
+  "version": "1.5.1",
+  "versionCode": 8,
+  "file": "pkg-helper-072aaa16bda6c97e.enc",
+  "sha256": "072aaa16bda6c97eea6d96a26372e3776fe175dc8b3774252e92d4fad49f2884",
   "size": 99806,
-  "iv": "0DaoIqvJYxlEGRq5",
-  "key": "UMPESrDELEdzxOEQ6NLFB8z0Za5KLi2pN6VthMDS0Bo=",
-  "notes": "小幫手加線上更新：開App自動檢查、有新版跳提示下載安裝，之後不用隨身碟",
-  "signature": "MEMCIBXQbEgRxQ9TKe8M4DGsMap3c8JlDbQ75VSUQTT56qpyAh8im1HFVWh50XCmbkx3n0PMxTVKU+Wf9zCRoQK2YPFa"
+  "iv": "x6NLnEP2QnWMp1/K",
+  "key": "r2VF2huCDXrRu8xrScZn/ZtHtFFV1mLZBythsfCe0p8=",
+  "notes": "開機自動鏡像,root預授免點立即開始",
+  "signature": "MEUCIQCSAFg7lA/JldCtOuWQ78zVS05YWtxVCSUccbHyBkQc+AIgHyyzCOLl/C4LCbq40MiVr4EL6fK3jAVGEhg/iF4H3uY="
 }
