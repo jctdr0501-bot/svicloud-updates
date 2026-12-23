@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "file": "pkg-6e5330937434.enc",
-  "sha256": "e5a3662de70e670354c4d1fe2e173f7c92c19672d9d53a018a075773723b97c4",
-  "signature": "2s1n5bAb2xRKfp68LZuRJq6HpRf4I/FaB6jmT0zwkPo0601lOXrjFGeyzAoexCIKrtz3cnO2Rkb3FI0isjKsBQ==",
-  "size": 8027336,
-  "notes": "修線上更新靜默失敗（顯示原因）；盒子連線診斷 log 與自動降級重試"
+  "version": "1.2.3",
+  "file": "pkg-86860ac66e3f.enc",
+  "sha256": "b9c2304cfe1b1ed67242b6f8a4e7cb8dda3cc4ea899e237ffbbb02dff6c6644e",
+  "signature": "rVoHqhO1xPYTeMjceOQarBwc1G+NeuGUuGcNfpz5wSOxyf/QQtw7nxi5pFQO45tpIl+NJGHD/XY4gzHfnt/nDw==",
+  "size": 8031181,
+  "notes": "修盒子抓不到畫面（dummy byte EOF 握手競態）；連線診斷加複製按鈕、盒子端錯誤輸出與結束代碼進診斷"
 }
