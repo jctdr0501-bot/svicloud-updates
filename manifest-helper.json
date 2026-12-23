@@ -1,11 +1,11 @@
 {
-  "version": "1.5.4",
-  "versionCode": 11,
-  "file": "pkg-helper-60c523792a58a5fb.enc",
-  "sha256": "60c523792a58a5fb20c10ef1b3782ca7f7eff0a9d383ff4140fe5271c17bd143",
+  "version": "1.6.0",
+  "versionCode": 12,
+  "file": "pkg-helper-fcaecb83a6656cbd.enc",
+  "sha256": "fcaecb83a6656cbd7fc9a22a84100925947ffb5d2544c238e8003f03b9d34ee2",
   "size": 99806,
-  "iv": "NmHJ2IMEgpEKCCEd",
-  "key": "j5E7fQomuiRfA3KTUARkCl8dNs+GrLAPVRg9FXeTj+8=",
-  "notes": "version display fix, auto restart mirror, faster mirror",
-  "signature": "MEYCIQC+AroVj8Q5+q/V/wa+CRYea78cWSuzut+xIyCRcbi2VwIhAO7Jd7vcW99XMzicRylfko//6Z5jTEHKUAh9//J9Rfc8"
+  "iv": "D+sBN0+HX3PE8xB7",
+  "key": "xRAkWHsXA/e3EXSjj/JgCDRdKm6Lho8wjnQPXJkTkUM=",
+  "notes": "mirror hardware H264 1920x1080 30fps 10Mbps",
+  "signature": "MEUCIQDpimv9TrkPuD2Q1V2bgvv4dzqyxdHp/D9SH9xxR3GBPAIgPjXf/4XWyamWiBhSzkfIMJE9IRSSmZHYEs6nXdiKpQ0="
 }
