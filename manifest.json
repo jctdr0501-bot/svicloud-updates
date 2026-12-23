@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
-  "file": "pkg-287501e5b337.enc",
-  "sha256": "353bdfcc39a55eff78c14a0edbb58f732f1f5f00b92e5b3fed3d630c46751d6d",
-  "signature": "OgdcQaF8mKxAFGSNzlIFC6MbczVJNpTk5XMnccSGfVQYsdLJf4G5ghWGdNl8HEo6WeJsmJHMCroh+f40jIQbCw==",
-  "size": 8047402,
-  "notes": "修黑畫面閃爍：關鍵幀請求節流、畫面健康判定自動換編碼器（軟體編碼/Baseline）、診斷顯示 frame 統計與編碼器清單"
+  "version": "1.2.5",
+  "file": "pkg-43668ac49237.enc",
+  "sha256": "1bb998efdca3419a54f2ab54465157a9bd05c8000a8d447ccefae2b8eca4c951",
+  "signature": "HCa78Z0eoOcaTPqEK2qa9np+FWVHNIzXXU5sIRHrjfj+B9dVfkRfY6AKblQhaK9ND9Hr33wU5Ar3v9NOLH3jAg==",
+  "size": 8128237,
+  "notes": "小浮球常駐任意拖曳、面板不自動消失；黑畫面替代擷取（screencap截圖串流/虛擬顯示器）"
 }
