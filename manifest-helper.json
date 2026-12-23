@@ -1,0 +1,11 @@
+{
+  "version": "1.5.0",
+  "versionCode": 7,
+  "file": "pkg-helper-258e2c8a380a17fa.enc",
+  "sha256": "258e2c8a380a17fa2c66a85c0f01b049a592aad97b7ef2117265bbe3e0ce95c2",
+  "size": 99806,
+  "iv": "0DaoIqvJYxlEGRq5",
+  "key": "UMPESrDELEdzxOEQ6NLFB8z0Za5KLi2pN6VthMDS0Bo=",
+  "notes": "小幫手加線上更新：開App自動檢查、有新版跳提示下載安裝，之後不用隨身碟",
+  "signature": "MEMCIBXQbEgRxQ9TKe8M4DGsMap3c8JlDbQ75VSUQTT56qpyAh8im1HFVWh50XCmbkx3n0PMxTVKU+Wf9zCRoQK2YPFa"
+}
