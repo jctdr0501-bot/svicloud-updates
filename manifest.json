@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
-  "file": "pkg-43668ac49237.enc",
-  "sha256": "1bb998efdca3419a54f2ab54465157a9bd05c8000a8d447ccefae2b8eca4c951",
-  "signature": "HCa78Z0eoOcaTPqEK2qa9np+FWVHNIzXXU5sIRHrjfj+B9dVfkRfY6AKblQhaK9ND9Hr33wU5Ar3v9NOLH3jAg==",
-  "size": 8128237,
-  "notes": "小浮球常駐任意拖曳、面板不自動消失；黑畫面替代擷取（screencap截圖串流/虛擬顯示器）"
+  "version": "1.2.6",
+  "file": "pkg-a59c721bbf53.enc",
+  "sha256": "f05ac452e3fca1f3415a2175ca9e9e626ba8c36cbf13fc25bd3264c40fe30cb0",
+  "signature": "D0A0dEI33aCwN9+9jFxyeQjh3mKTaBwtLS2fXCBRxXyoHrAKL45yRITB2DE9tnS2mBr0NlBqzKhj1v+kmZfvBw==",
+  "size": 8119410,
+  "notes": "修畫面錯位殘影；設定頁可強制虛擬顯示器擷取（前景影視App啟動到虛擬顯示器）；暫時停用硬體重疊"
 }
