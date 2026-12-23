@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
-  "file": "pkg-86860ac66e3f.enc",
-  "sha256": "b9c2304cfe1b1ed67242b6f8a4e7cb8dda3cc4ea899e237ffbbb02dff6c6644e",
-  "signature": "rVoHqhO1xPYTeMjceOQarBwc1G+NeuGUuGcNfpz5wSOxyf/QQtw7nxi5pFQO45tpIl+NJGHD/XY4gzHfnt/nDw==",
-  "size": 8031181,
-  "notes": "修盒子抓不到畫面（dummy byte EOF 握手競態）；連線診斷加複製按鈕、盒子端錯誤輸出與結束代碼進診斷"
+  "version": "1.2.4",
+  "file": "pkg-287501e5b337.enc",
+  "sha256": "353bdfcc39a55eff78c14a0edbb58f732f1f5f00b92e5b3fed3d630c46751d6d",
+  "signature": "OgdcQaF8mKxAFGSNzlIFC6MbczVJNpTk5XMnccSGfVQYsdLJf4G5ghWGdNl8HEo6WeJsmJHMCroh+f40jIQbCw==",
+  "size": 8047402,
+  "notes": "修黑畫面閃爍：關鍵幀請求節流、畫面健康判定自動換編碼器（軟體編碼/Baseline）、診斷顯示 frame 統計與編碼器清單"
 }
