@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
-  "file": "pkg-6a277fb91bfe.enc",
-  "sha256": "a7fbdad1e541aa9551a6272501dec5f2440f713f12d58b455ac418e288cf4017",
-  "signature": "Q+MgcvYmZgoDZenYiE7nMEgQVGw2gw5aV2QjtII8UKA9MYSvHXxdZzC2+AHhVLEsWzvIcCax8D8vHC0KxcRGBg==",
-  "size": 8136173,
-  "notes": "優化虛擬顯示器控制卡頓：720p/2.5Mbps/30fps、關鍵幀4秒、PLI重置節流10秒且被擋不清佇列、控制優先與低延遲播放"
+  "version": "1.2.9",
+  "file": "pkg-92c5a871d59d.enc",
+  "sha256": "db305096224a73e41a8683f51b02ceeda29a0312d7623e20b5fd65192e60ceec",
+  "signature": "s+vU2ZlgpN2hwXPY6Ucbw7NsB13iykHmDKZd3FEit+8ezu1zoPvCeT3YmAbaU4j240In2DT8Rd0As+du3i8QDg==",
+  "size": 8127423,
+  "notes": "虛擬顯示器Aborted先間隔重試虛擬3次不退標準、記住的虛擬成功模式不被標準連上覆蓋、Aborted診斷附stderr全文"
 }
