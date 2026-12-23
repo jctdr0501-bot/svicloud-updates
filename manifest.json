@@ -1,8 +1,8 @@
 {
   "version": "1.3.0",
-  "file": "pkg-0eb9f2788478.enc",
-  "sha256": "2f4a0eaf32c55a79d5aec0f6d03685e53b06e2e2e3c24d948013f0e14368770d",
-  "signature": "bGUjRMpHAHm+2gJY9ZEdLaz98lmnaM56Vfyu8Uc5ukDs03I7R93XLqRQJkXjilq3HQtn20DNlkYWFRXshv2RBA==",
-  "size": 13478365,
+  "file": "pkg-20d9969df9d7.enc",
+  "sha256": "52a2e737f7f134a912a21edf17f280d0209fd485a8af7d871cd943d1e3ec5fb5",
+  "signature": "m1nHMknhg6QobAhbqJrOesyQwD5tZhGHPR8U596THiHhznoCl1/f1DF3TliUA6yTj0pS/JJ68SFF/55leJuSCQ==",
+  "size": 13254230,
   "notes": "整套一次排查：root停硬體重疊主顯示器優先、虛擬Aborted根因、控制卡頓、前端競態、更新回滾驗證"
 }
