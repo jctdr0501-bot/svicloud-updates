@@ -1,8 +1,8 @@
 {
-  "version": "1.2.6",
-  "file": "pkg-a59c721bbf53.enc",
-  "sha256": "f05ac452e3fca1f3415a2175ca9e9e626ba8c36cbf13fc25bd3264c40fe30cb0",
-  "signature": "D0A0dEI33aCwN9+9jFxyeQjh3mKTaBwtLS2fXCBRxXyoHrAKL45yRITB2DE9tnS2mBr0NlBqzKhj1v+kmZfvBw==",
-  "size": 8119410,
-  "notes": "修畫面錯位殘影；設定頁可強制虛擬顯示器擷取（前景影視App啟動到虛擬顯示器）；暫時停用硬體重疊"
+  "version": "1.2.7",
+  "file": "pkg-d1b08faf5501.enc",
+  "sha256": "2295fc04ff11f8f91565f0ce39f7c8933e95bbc699c10c1b1d090d930a696c4d",
+  "signature": "zfL7GbIMG9iNCqY4TaJp/R2ZSKU98Fmr6mJN57I18vn+7/oLa4fjwb0/XEgjxQSyaPq3T6dfvPKVX4SPJ4p4Bg==",
+  "size": 8135802,
+  "notes": "聲音去向設定：預設電視不擷取不搶電視聲音，選手機才擷取；修虛擬顯示器 start_app 改 control 訊息啟動前景App"
 }
