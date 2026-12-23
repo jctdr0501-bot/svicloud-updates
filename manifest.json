@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "file": "pkg-fc5a81fb195a.enc",
-  "sha256": "81d816a59388d9ddb4f748cf2b6f6055df7509a72b42bc37da760fdd12e1e364",
-  "signature": "KKhoOU2C3zARHHxaoFIvoFk+bRHN+yvb1fDJ9pW9trsQMy9zB0m5C4ULvOKy6LppYZ0afYBYwVKGTE0XmXDeDQ==",
-  "size": 8001649,
-  "notes": "半透明遊戲式遙控佈局、線上更新、自動判定在家/在外"
+  "version": "1.2.1",
+  "file": "pkg-a92db48c9ceb.enc",
+  "sha256": "7c480e1aaec74f8245139e2206257394e96627e65cf6f7d5b820296dcc27dccf",
+  "signature": "hxTfi9Yxw/Hj0vZHSxj1/NOvIMAwJDYTKlZzI5nmmrOB8UrBGdq5RoR2DzPShH9oj8CdBx/f+2rfUZWI6dgNAA==",
+  "size": 8017562,
+  "notes": "修未連線提示與遙控面板重疊；連線失敗顯示原因分類（IP連不上/逾時、ADB拒絕、等待電視授權）；設定頁顯示目前盒子IP:port"
 }
