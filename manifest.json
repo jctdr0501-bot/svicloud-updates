@@ -1,8 +1,8 @@
 {
-  "version": "1.2.9",
-  "file": "pkg-92c5a871d59d.enc",
-  "sha256": "db305096224a73e41a8683f51b02ceeda29a0312d7623e20b5fd65192e60ceec",
-  "signature": "s+vU2ZlgpN2hwXPY6Ucbw7NsB13iykHmDKZd3FEit+8ezu1zoPvCeT3YmAbaU4j240In2DT8Rd0As+du3i8QDg==",
-  "size": 8127423,
-  "notes": "虛擬顯示器Aborted先間隔重試虛擬3次不退標準、記住的虛擬成功模式不被標準連上覆蓋、Aborted診斷附stderr全文"
+  "version": "1.3.0",
+  "file": "pkg-0eb9f2788478.enc",
+  "sha256": "2f4a0eaf32c55a79d5aec0f6d03685e53b06e2e2e3c24d948013f0e14368770d",
+  "signature": "bGUjRMpHAHm+2gJY9ZEdLaz98lmnaM56Vfyu8Uc5ukDs03I7R93XLqRQJkXjilq3HQtn20DNlkYWFRXshv2RBA==",
+  "size": 13478365,
+  "notes": "整套一次排查：root停硬體重疊主顯示器優先、虛擬Aborted根因、控制卡頓、前端競態、更新回滾驗證"
 }
